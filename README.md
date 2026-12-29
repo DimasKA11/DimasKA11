@@ -12,7 +12,7 @@
 <!-- Digambar ulang tiap malam oleh .github/workflows/kontribusi.yml -->
 <img src="https://raw.githubusercontent.com/DimasKA11/DimasKA11/gambar/kontribusi.svg" width="100%" alt="Contributions in the last year">
 
-<p align="center"><img src="images/skills.svg" width="640" alt="Linux, Ubuntu Server, Proxmox, Docker, Cisco, TP-Link, CCTV and NVR, MySQL"></p>
+<p align="center"><img src="images/skills.svg" width="480" alt="Linux, Ubuntu Server, Proxmox, Docker, Prometheus, Grafana, k6, Cisco, TP-Link, CCTV and NVR, MySQL"></p>
 
 <h2>Projects</h2>
 
@@ -25,10 +25,10 @@
       <code>Next.js</code> <code>TypeScript</code> <code>PostgreSQL</code>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/DimasKA11/dompehku"><img src="images/dompehku.webp" alt="Dompehku logo"></a><br>
-      <b><a href="https://github.com/DimasKA11/dompehku">Dompehku</a></b><br>
-      Offline money tracker for Android<br>
-      <code>React Native</code> <code>Expo</code> <code>SQLite</code>
+      <a href="https://github.com/DimasKA11/dimsaku"><img src="images/dimsaku.webp" alt="Dimsaku login page"></a><br>
+      <b><a href="https://github.com/DimasKA11/dimsaku">Dimsaku</a></b> · <a href="https://dimsaku.vercel.app">open</a><br>
+      Money tracker that encrypts records on the device<br>
+      <code>React Native</code> <code>Expo</code> <code>PostgreSQL</code>
     </td>
   </tr>
 </table>
